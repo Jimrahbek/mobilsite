@@ -1,0 +1,95 @@
+/*************** Reset *********************/
+* {
+  margin: 1rem;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 40%;
+  height: 40%;
+  display: block;
+}
+/***********padding og margin***********************/
+main {
+  padding: 20px;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+}
+
+* {
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-size: 1.75rem;
+}
+
+/******************header***************************/
+header {
+  background-color: #eefcff;
+}
+
+/********************footer***********************/
+footer {
+  background-color: #eefcff;
+}
+/********************main***********************/
+main {
+  background-color: #ccebf1;
+}
+
+dt {
+  color: white;
+  background-color: #daf3f8;
+}
+
+dd {
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+h3 {
+  color: white;
+  background-color: #daf3f8;
+  font-family: "Eater", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  color: white;
+
+  font-family: "Syncopate", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/**********************billeder********************/
+img {
+  width: 80%;
+  margin-bottom: 0.5rem;
+}
+/*************************fonts*************************/
+h1 {
+  color: white;
+  text-shadow: 2px 1px 3px;
+  font-family: "Syncopate", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+@font-face {
+  font-family: "marcellusregular";
+  src: url("marcellus-regular-webfont.woff2") format("woff2"),
+    url("marcellus/marcellus-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+p {
+  font-family: "marcellusregular";
+  color: white;
+}
